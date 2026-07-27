@@ -1,0 +1,9 @@
+spring:
+    application:
+        name: city-bus-auth-token-retriever
+
+    threads:
+        virtual:
+            enabled: true
+
+debug: true
