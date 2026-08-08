@@ -31,7 +31,7 @@ public class BrowserManager {
                         .setArgs(List.of(
                                 "--disable-blink-features=AutomationControlled",
                                 "--no-sandbox",
-                                "--disable-web-security"  // убирает CSP ограничения
+                                "--disable-web-security"
                         ))
                         .setExecutablePath(Paths.get("C:/Users/LidLowe/AppData/Local/ms-playwright/chromium-1228/chrome-win64/chrome.exe"))
         );
